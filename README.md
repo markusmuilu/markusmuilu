@@ -1,7 +1,7 @@
 ## Markus Muilu
 
 Master's student in Machine Learning, Data Science and AI at Aalto University.
-Junior data scientist at Elo. Based in Helsinki.
+ML engineer at Synergi, working on energy forecasting and optimisation. Based in Helsinki.
 
 I build things that run unattended, then measure whether they actually work.
 
